@@ -1,0 +1,25 @@
+{
+  "name": "nuclear-mini-player-mobile",
+  "version": "1.0.0-beta.0",
+  "description": "Nuclear Mini Player Mobile - a mobile-friendly mini player for Nuclear Mobile.",
+  "author": "visa",
+  "license": "GPL-3.0-only",
+  "main": "index.js",
+  "keywords": [
+    "nuclear",
+    "nuclear-plugin",
+    "mini-player",
+    "mobile",
+    "lyrics",
+    "synced-lyrics",
+    "queue",
+    "playlists"
+  ],
+  "nuclear": {
+    "displayName": "Mini Player Mobile",
+    "categories": [
+      "lyrics",
+      "other"
+    ]
+  }
+}
