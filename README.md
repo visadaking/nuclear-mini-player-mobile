@@ -2,7 +2,7 @@
 
 nuclear mini player but mobile, for ivan's nuclear mobile!
 
-same vibe as nuclear mini player, just actually made to work nicely on mobile.
+same plugin as nuclear mini player, just actually made to work on mobile.
 
 
 Nuclear Mini Player Mobile features - 
