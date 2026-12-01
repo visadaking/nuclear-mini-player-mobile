@@ -1,36 +1,40 @@
 # Nuclear Mini Player Mobile
 
-A mobile-friendly mini player plugin for [Nuclear](https://github.com/nukeop/nuclear), based on [Nuclear Mini Player](https://github.com/visadaking/nuclear-mini-player).
+nuclear mini player but mobile, for ivan's nuclear mobile!
 
-It provides a compact player UI with synced lyrics, queue and playlist access, theme sync, and resilient host-API integration, adapted for mobile-friendly use.
+same vibe as nuclear mini player, just actually made to work nicely on mobile.
 
-## Features
 
-- **Synced lyrics** with multiple providers and automatic fallback
-- **Queue and playlist access** from the mini player
-- **Theme sync** with Nuclear
-- **Media controls and seek** for playback control
-- **Mobile-friendly layout** with touch-oriented targets
-- **Ambient artwork glow** that follows the current track
+Nuclear Mini Player Mobile features - 
 
-## Installation
+```
+metadata cleaning for cleaner titles (automatically removes feat., official, remastered, etc)
 
-### From Nuclear plugin store
+dynamic split layout mode (artwork and lyrics go side-by-side when there is space)
 
-Once published in the [Nuclear plugin registry](https://github.com/NuclearPlayer/plugin-registry), install it from Nuclear's plugin store.
+full theme sync support (miniplayer accent color now matches your Nuclear theme automatically)
 
-### Manual install / development
+added MediaSession support (use your system media keys and lockscreen to control playback)
 
-1. Clone or download this repository.
-2. In Nuclear, open the **Plugins** / **Installed** tab and click **Add Plugin**.
-3. Select the folder containing `package.json` and `index.js`.
+integrated 5 lyric sources (LRCLib, Netease, Kugou, Genius, OVH) with automatic fallback logic
 
-## Release packaging
+queue menu dropdown to see and jump to upcoming tracks directly
 
-The plugin registry expects a GitHub release with a `plugin.zip` asset. The zip should contain the built plugin files at the root level (at minimum `index.js` and `package.json`).
+playlist browsing with playlist details and add-to-queue
 
-This repository includes a GitHub Actions workflow at `.github/workflows/release.yml` that creates `plugin.zip` and attaches it to GitHub releases for `v*` tags.
+mobile-friendly layout with bigger touch targets
 
-## License
+detached popup falls back to an in-app floating player on mobile instead of trying to open desktop popups
 
-[GPL-3.0-only](LICENSE)
+added ambient background glow that matches the current track artwork
+
+synced lyrics support (tap a line to seek the song instantly)
+
+copy to clipboard and manual refresh buttons
+
+resizable and draggable interface (it stays where you put it)
+```
+
+-------------------------------------------------------------
+
+version 1.0.0 beta as of 1/12/2026  nuclear mobile mini player is beta remember that
